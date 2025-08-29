@@ -1,4 +1,4 @@
-# AVX-Based Timing Side Channel — ASLR Detection (Concise)
+# AVX-Based Timing Side Channel — ASLR Detection
 
 **Author:** Byte Reaper
 
@@ -32,3 +32,4 @@ gcc -mavx2 -O2 file.c -o AVX-Side-Channel
 ## License :
 
 MIT
+
